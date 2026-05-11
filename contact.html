@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Structura Civil Engineering</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand"><img src="logo.png" alt="Structura Civil Logo" class="logo-img"></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">🌙</button>
+            <button class="mobile-menu-btn" aria-label="Menu">☰</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Start Your Project</h1>
+            <p class="intro">Discuss your civil engineering needs with our licensed professionals. Free consultations for qualified projects.</p>
+        </section>
+
+        <div class="contact-wrapper">
+            <section class="contact-info">
+                <div class="info-card">
+                    <div class="info-icon">📧</div>
+                    <h3>Project Inquiries</h3>
+                    <p>projects@structuracivil.com</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📱</div>
+                    <h3>Main Office</h3>
+                    <p>+1 (555) 234-5678</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📍</div>
+                    <h3>Location</h3>
+                    <p>789 Engineering Plaza<br>Metro City, MC 67890</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🕐</div>
+                    <h3>Office Hours</h3>
+                    <p>Mon - Fri: 8AM - 5PM<br>Site visits by appointment</p>
+                </div>
+            </section>
+
+            <section class="contact-form-section">
+                <form class="contact-form" id="contactForm">
+                    <h2>Civil Engineering Inquiry</h2>
+                    
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="company">Company / Organization</label>
+                        <input type="text" id="company" name="company" placeholder="Company or Municipality">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="project-type">Project Type *</label>
+                        <select id="project-type" name="project-type" required>
+                            <option value="">Select project type...</option>
+                            <option value="building">Building Design</option>
+                            <option value="bridge">Bridge / Structure</option>
+                            <option value="transportation">Roadway / Transportation</option>
+                            <option value="water">Stormwater / Drainage</option>
+                            <option value="geotech">Geotechnical / Foundation</option>
+                            <option value="inspection">Structural Inspection</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="budget">Project Budget Range</label>
+                        <select id="budget" name="budget">
+                            <option value="">Select budget range...</option>
+                            <option value="under100k">Under $100,000</option>
+                            <option value="100k-500k">$100,000 - $500,000</option>
+                            <option value="500k-1m">$500,000 - $1,000,000</option>
+                            <option value="1m-5m">$1,000,000 - $5,000,000</option>
+                            <option value="over5m">Over $5,000,000</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Project Description *</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Describe your project scope, location, timeline, and any specific engineering requirements..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full">Request Consultation</button>
+                </form>
+                
+                <div class="form-success" id="formSuccess">
+                    <div class="success-icon">✓</div>
+                    <h3>Message Sent!</h3>
+                    <p>Thank you for reaching out. We'll get back to you soon.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Structura Civil Engineering. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
